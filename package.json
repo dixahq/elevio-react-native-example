@@ -16,12 +16,22 @@
     "react-native-webview": "13.8.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.24.0"
+    "@babel/core": "^7.29.21"
   },
   "private": true,
   "overrides": {
-    "semver": "7.6.0",
-    "ws": "8.17.1",
-    "braces": "3.0.3"
+    "semver": "^7.8.6",
+    "ws": "^8.23.0",
+    "braces": "3.0.3",
+    "tar": "^8.0.2",
+    "plist": "^5.1.2",
+    "fast-xml-parser": "^5.12.1",
+    "@xmldom/xmldom": "^0.8.15",
+    "postcss": "^8.5.35",
+    "uuid": "^11.1.1",
+    "send": "^0.19.2"
+  },
+  "engines": {
+    "node": "^22.13.0 || ^24.3.0 || >=26.0.0"
   }
 }
